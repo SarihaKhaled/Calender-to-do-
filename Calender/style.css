@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f0ff;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #b784f2;
+}
+
+#calendar {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  gap: 10px; /* spacing between day columns */
+  flex-wrap: wrap; 
+}
+
+.day {
+  background-color: #ffe6fa;
+  border: 2px solid #d3a4f7;
+  border-radius: 10px;
+  width: 13%;
+  height: 400px;        
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;      
+  position: relative;  
+  margin-bottom: 20px;  
+}
+
+.day h3 {
+  color: #b784f2;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.day .controls {
+  position: sticky;
+  top: 0;
+  background-color: #ffe6fa;
+  padding-bottom: 5px;
+  z-index: 10;
+}
+
+.day button {
+  background-color: #d3a4f7;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  margin-right: 5px;
+  transition: background-color 0.3s;
+}
+
+.day button:hover {
+  background-color: #b784f2;
+}
+
+.day button:active {
+  background-color: #9c5cd6;
+}
+
+.day .events-container {
+  flex: 1;
+  overflow-y: auto;  /* scrollable events area */
+  padding-right: 5px; 
+}
+
+.event {
+  background-color: #f9d1ff;
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.event input {
+  border: none;
+  background-color: #f9d1ff;
+  padding: 3px 5px;
+  border-radius: 3px;
+  font-size: 14px;
+  width: 80%;
+  box-sizing: border-box;
+}
+
+.event input:focus {
+  outline: 2px solid #b784f2;
+  background-color: #fff0ff;
+}
